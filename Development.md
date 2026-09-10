@@ -42,7 +42,9 @@ Live: https://quick-app-switch.lovable.app
 
 ## Wiki maintenance
 
-Documentation lives in `/wiki` so it versions with the code (GitHub’s optional Wiki tab is a separate git repo). When you change schema, routes, or auth rules, update:
+Documentation lives in `/wiki` so it versions with the code. The same pages are published on the GitHub Wiki: https://github.com/MaxBurn-09/quick-app-switch/wiki
+
+When you change schema, routes, or auth rules, update both copies (or copy `wiki/*.md` to the `*.wiki.git` remote). Also update:
 
 - [Database](Database) for migrations / RLS
 - [Routes](Routes) and [Source map](Source-Map) for files
